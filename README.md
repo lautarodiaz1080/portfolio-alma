@@ -1,16 +1,19 @@
-# Portfolio — plantilla inicial
+# Portfolio de diseño — AG
 
-Sitio estático responsive para portfolio de diseño industrial. No requiere React, instalación ni dependencias: HTML, CSS y JavaScript.
+Sitio estático para presentar una selección de proyectos. Está publicado con GitHub Pages en:
 
-## Antes de publicar
-1. Reemplazá `NOMBRE APELLIDO` por el nombre profesional que quieras mostrar.
-2. Reemplazá `tuemail@correo.com` por tu correo.
-3. Reemplazá los enlaces `#` de Behance, LinkedIn e Instagram por tus perfiles.
-4. Sustituí los bloques visuales de muestra por renders/fotografías reales. Podés guardar las imágenes en `assets/images/` y usarlas en `index.html`.
-5. Revisá la lista de herramientas y dejá solo las que realmente utilizás.
+https://lautarodiaz1080.github.io/portfolio-alma/
 
-## Publicar gratis con GitHub Pages
-1. En este repositorio entrá a **Settings → Pages**.
-2. En **Build and deployment**, elegí **Deploy from a branch**.
-3. Seleccioná `main` y `/ (root)`, luego **Save**.
-4. GitHub Pages publicará el sitio en `https://lautarodiaz1080.github.io/portfolio-alma/` cuando termine el despliegue.
+## Contenido
+
+- El sitio toma el monograma AG y la dirección cromática de la carpeta compartida.
+- Las imágenes están agrupadas en proyectos cuando el nombre aparece en las láminas. El resto queda en “Objetos y exploraciones”.
+- Los originales incluidos en el ZIP se conservan bajo `assets/Estilo/`, `assets/Referencias/` y `assets/Proyectos/`.
+
+## Información pendiente para completar
+
+No se agregaron datos personales o de contacto porque no estaban incluidos en el ZIP. Quedan por confirmar el nombre profesional, correo, perfiles sociales, formación, herramientas y descripciones detalladas de los proyectos.
+
+## Publicación
+
+El sitio usa HTML, CSS y JavaScript sin dependencias. GitHub Pages debe servir la rama `main` desde la raíz del repositorio.
